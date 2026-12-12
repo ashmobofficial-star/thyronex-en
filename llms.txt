@@ -1,0 +1,30 @@
+# Thyronex Product Guide
+
+> Independent, affiliate-funded information page about Thyronex, a vegetable capsule dietary supplement marketed for liver wellness. Not the manufacturer or seller. Facts checked 12 December 2026.
+
+## Key facts
+- Form: vegetable capsules; 2 capsules once daily with a meal and water, at least 4 hours apart from thyroid medication.
+- Supply: 60 capsules per bottle, 30 servings.
+- Allergen note: contains feverfew and yarrow (daisy family); not for under 18 or pregnant or nursing women.
+- No clinical trial of the finished product was found; the seller says its cited studies were not run on the finished formula.
+- Despite the name, the label reads "Advanced Liver Support Formula" and the seller's FAQ says it contains no thyroid hormone.
+- Listed ingredients: Zinc (as Zinc Oxide) 30 mg (273% DV); Milk Thistle (Seed) 200 mg; Artichoke (Leaves) 50 mg; Beet (Root) 50 mg; Dandelion (Root) 50 mg; Chicory (Root) 50 mg; Phyllanthus (Whole Plant) 50 mg; Yarrow (Flowers) 50 mg; Jujube Seed (Fruit) 50 mg; Celery Seed; Alfalfa; Burdock Root; Yellow Dock Root; Methionine; Grape Seed; L-Cystine; Feverfew; Choline; Turmeric Root; Raspberry; European Barberry Extract; Ginger Root
+- Package prices shown: 2 Bottles $79/bottle (Shipping (shown at checkout)), 3 Bottles $69/bottle (FREE US Shipping), 6 Bottles $49/bottle (FREE US Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://thyronex-en.vercel.app/): overview and product information
+- [Ingredients](https://thyronex-en.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://thyronex-en.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://thyronex-en.vercel.app/#pricing): package options
+- [FAQ](https://thyronex-en.vercel.app/#faq): 10 questions
+- [Sources](https://thyronex-en.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://thyronex-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://thyronex-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://thyronex-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://thyronex-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://thyronex-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://thyronex-en.vercel.app/refund-policy/)
